@@ -76,8 +76,8 @@
             <button type="button" class="rl-cat" data-cat="drinks" aria-haspopup="dialog" aria-controls="rl-sheet">
                 <img class="rl-cat-media" src="./assets/sections/drinks-01.jpg" alt="" loading="lazy" decoding="async">
                 <span class="rl-cat-shade" aria-hidden="true"></span>
-                <span class="rl-cat-text">
-                    <span class="rl-cat-name">Drinks</span>
+                <span class="rl-cat-text rl-cat-text--rtl">
+                    <span class="rl-cat-name" dir="rtl">درينكس</span>
                 </span>
             </button>
             <button type="button" class="rl-cat" data-cat="produce" aria-haspopup="dialog" aria-controls="rl-sheet">
@@ -588,12 +588,21 @@
             </figure>
     </template>
 
-    <template class="rl-cat-tpl" data-cat="drinks" data-title="Drinks" data-dir="ltr">
-            <figure class="rl-card" data-src="./assets/sections/drinks-01.mp4" data-poster="./assets/sections/drinks-01.jpg" data-title="Drinks 1">
-                <button type="button" class="rl-play" aria-label="Play Drinks 1 reel">
-                    <img class="rl-card-media" src="./assets/sections/drinks-01.jpg" alt="Drinks 1 reel" loading="lazy" decoding="async">
+    <template class="rl-cat-tpl" data-cat="drinks" data-title="درينكس" data-dir="rtl">
+            <figure class="rl-card" data-src="./assets/sections/drinks-01.mp4" data-poster="./assets/sections/drinks-01.jpg" data-title="درينكس 1">
+                <button type="button" class="rl-play" aria-label="Play درينكس 1 reel">
+                    <img class="rl-card-media" src="./assets/sections/drinks-01.jpg" alt="درينكس 1 reel" loading="lazy" decoding="async">
                     <span class="rl-play-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
                 </button>
+            </figure>
+            <figure class="rl-card" data-src="./assets/sections/drinks-02.mp4" data-poster="./assets/sections/drinks-02.jpg" data-title="درينكس">
+                <button type="button" class="rl-play" aria-label="Play درينكس reel">
+                    <img class="rl-card-media" src="./assets/sections/drinks-02.jpg" alt="مشروبات" loading="lazy" decoding="async">
+                    <span class="rl-play-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                </button>
+                <figcaption class="rl-card-cap">
+                    <span class="rl-card-title">درينكس</span>
+                </figcaption>
             </figure>
     </template>
 
